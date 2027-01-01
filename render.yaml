@@ -1,0 +1,24 @@
+services:
+  - type: worker
+    name: x-cxs
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: API_ID
+        value: "287047"
+      - key: API_HASH
+        value: "4fa9a7becae988952871a24facfac"
+      - key: BOT_TOKEN
+        value: "9187620508:AAGniTnx4aguNe4AfB7SO1ogORrmh49H-80"
+      - key: ADMIN_ID
+        value: "8919487892"
+      - key: ADMIN_CHAT_ID
+        value: "8919487892"
+      - key: DB_PATH
+        value: "/opt/render/project/src/xcxs.db"
+      - key: SESSION_DIR
+        value: "/opt/render/project/src/sessions"
+      - key: PYTHON_VERSION
+        value: "3.11.9"
